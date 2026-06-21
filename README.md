@@ -1,16 +1,12 @@
-## Hi there 👋
+Hey! Nice to see you.
+🦸‍♂️ About Me:
+👨‍💻 I’m currently learning Mern Stack Development.
+💬 Ask me about Javascript, React.js, Node.js or any general software development questions
+⚡ Fun fact: I really enjoy playing chess in my free time.
+🌐 Socials:
+Instagram LinkedIn X
 
-<!--
-**pankajrana19/pankajrana19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Tech Stack:
+HTML5 CSS3 JavaScript React NodeJS MongoDB TailwindCSS
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python Java C++ MySQL PHP Pandas Scikit Learn Numpy Anaconda Next.js
